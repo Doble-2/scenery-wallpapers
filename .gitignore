@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+venv/
+.env
+.DS_Store
+# assets/imported/  <-- Commented out to allow committing wallpapers if desired
+

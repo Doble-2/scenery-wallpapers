@@ -1,0 +1,6 @@
+typer
+rich
+Pillow
+colorgram.py
+pyyaml
+python-dotenv

@@ -1,0 +1,755 @@
+00820c24262786b0e72a35643107ad56:
+  auto_tags:
+  - abstract
+  colors:
+  - '#15161e'
+  - '#848cd9'
+  - '#d2955d'
+  manual_tags: []
+  path: assets/abstract/platforms.png
+  resolution: 1920x1080
+0176326e84bca05bc03a5d25e1de02e6:
+  auto_tags:
+  - games
+  colors:
+  - '#1e0c18'
+  - '#141921'
+  - '#351d13'
+  manual_tags:
+  - isometric
+  - interior
+  - gaming
+  - cozy
+  - lofi
+  path: assets/games/room2.jpg
+  resolution: 3443x1440
+03dabb5c0a59a6e469b29a071c064d3d:
+  auto_tags:
+  - brand
+  colors:
+  - '#2d333f'
+  - '#5a5e68'
+  - '#dfe2e6'
+  manual_tags:
+  - cyber
+  - nord
+  - eye
+  - tech
+  - minimal
+  path: assets/brand/anime-eye-nord.png
+  resolution: 4208x2392
+0c6e93c6e3a021fbf2101d2408b2b167:
+  auto_tags:
+  - space
+  colors:
+  - '#222532'
+  - '#535869'
+  - '#665a64'
+  manual_tags:
+  - sci-fi
+  - interior
+  - window
+  - space
+  - dark
+  path: assets/space/00367.png
+  resolution: 3700x2480
+10c4b6e39be6e4f6d40a9dece589633d:
+  auto_tags:
+  - games
+  colors:
+  - '#271638'
+  - '#c092b3'
+  - '#69568f'
+  manual_tags:
+  - game
+  - desert
+  - minimal
+  - orange
+  - adventure
+  path: assets/games/odysee.jpg
+  resolution: 1920x1080
+1100e9630edc994c168b46b15ffc75f6:
+  auto_tags:
+  - anime
+  colors:
+  - '#35394e'
+  - '#76584b'
+  - '#545769'
+  manual_tags:
+  - nord
+  - interior
+  - minimal
+  - dark
+  path: assets/anime/wallpaper_nord_1.png
+  resolution: 7680x4320
+13d10b1359f2710702ec567941ab8bff:
+  auto_tags:
+  - abstract
+  colors:
+  - '#0b194a'
+  - '#1862ae'
+  - '#103582'
+  manual_tags:
+  - fluid
+  - abstract
+  - dark
+  - blue
+  - nebula
+  path: assets/abstract/4k-Blue-Galaxy-Waves-4K-Wallpaper.jpg
+  resolution: 3840x2160
+1635c491650700bb4d8f444664548dbe:
+  auto_tags:
+  - brand
+  colors:
+  - '#1e1e2e'
+  - '#7ba7cb'
+  - '#485e73'
+  manual_tags:
+  - archlinux
+  - branding
+  - minimal
+  - row
+  - dark
+  path: assets/brand/various-arch-2-4k.png
+  resolution: 3840x2160
+17166ceea921f555317631c972e6060b:
+  auto_tags:
+  - abstract
+  colors:
+  - '#140455'
+  - '#a20066'
+  - '#58005c'
+  manual_tags:
+  - gradient
+  - fluid
+  - vector
+  - purple
+  - clean
+  path: assets/abstract/minimal_gradient.png
+  resolution: 3840x2160
+1ae49dead845f1797f1bd5c13f67cc2a:
+  auto_tags:
+  - space
+  colors:
+  - '#031945'
+  - '#06368d'
+  - '#5ba8e2'
+  manual_tags:
+  - character
+  - 3d
+  - blue
+  - retro-futurism
+  path: assets/space/astroboy.jpeg
+  resolution: 5120x2880
+1fdfb6667a93cabedd92a5ad320ca366:
+  auto_tags:
+  - brand
+  colors:
+  - '#a183d9'
+  - '#866eb7'
+  - '#222235'
+  manual_tags:
+  - archlinux
+  - logo
+  - grid
+  - purple
+  - branding
+  path: assets/brand/arch_purple.png
+  resolution: 1920x1080
+207c3facf8b8acec4b131599010477f5:
+  auto_tags:
+  - nature
+  colors:
+  - '#f9e0c1'
+  - '#302b23'
+  - '#222329'
+  manual_tags:
+  - realistic
+  - sunset
+  - rock
+  - water
+  - orange
+  path: assets/nature/acoolrocket-dalle2-hokusai-non-prompt-landscape.png
+  resolution: 3840x2160
+283c8f0c63478282e44e39d5189304d9:
+  auto_tags:
+  - space
+  colors:
+  - '#09122d'
+  - '#385693'
+  - '#799dd2'
+  manual_tags:
+  - blackhole
+  - cosmic
+  - blue
+  - portal
+  - sci-fi
+  path: assets/space/space-portal-galaxy-desktop-wallpaper.jpg
+  resolution: 3840x2160
+2c36116295a5cf0d59d2055828c45197:
+  auto_tags:
+  - nature
+  colors:
+  - '#126ba4'
+  - '#44bae3'
+  - '#04335d'
+  manual_tags:
+  - underwater
+  - nature
+  - blue
+  - ocean
+  path: assets/nature/corals-fish-underwater-desktop-wallpaper.jpg
+  resolution: 3840x2160
+2e4cb5dc65fb8d1a442dc479b5e10bd2:
+  auto_tags:
+  - anime
+  colors:
+  - '#535c71'
+  - '#8f969f'
+  - '#1e1f42'
+  manual_tags:
+  - lofi
+  - rain
+  - window
+  - melancholic
+  - anime
+  path: assets/anime/00087.jpg
+  resolution: 1920x1080
+2e52286ee2dbfd8780ce488c4c728923:
+  auto_tags:
+  - nature
+  colors:
+  - '#101536'
+  - '#282b79'
+  - '#344c92'
+  manual_tags:
+  - fantasy
+  - forest
+  - magic
+  - purple
+  - dark
+  path: assets/nature/dc8530c-bdcf8466-625b-4a6e-aa76-222f2444b126.png
+  resolution: 3273x1832
+3116323d97166224d07eb1f78ff51960:
+  auto_tags:
+  - anime
+  colors:
+  - '#1d2932'
+  - '#416e51'
+  - '#aaac79'
+  manual_tags:
+  - ghibli
+  - nature
+  - cottagecore
+  - bright
+  - green
+  path: assets/anime/00335.jpg
+  resolution: 1728x1296
+38362b8ceef69e037c5a01e892a2c5f5:
+  auto_tags:
+  - anime
+  colors:
+  - '#60b5ca'
+  - '#4e5785'
+  - '#2e112f'
+  manual_tags:
+  - vibrant
+  - water
+  - blue
+  - fish
+  - colorful
+  path: assets/anime/00357.png
+  resolution: 1920x1080
+38f0d99c14a19ba5036065351992cf88:
+  auto_tags:
+  - games
+  colors:
+  - '#4f5682'
+  - '#7d5e73'
+  - '#e08c49'
+  manual_tags:
+  - minecraft
+  - sunset
+  - cozy
+  - ocean
+  - game
+  path: assets/games/cozy-minecraft.png
+  resolution: 3840x2160
+3fde5d1b4f0e655acdfbcfa7a29bfbed:
+  auto_tags:
+  - brand
+  colors:
+  - '#2e3440'
+  - '#515762'
+  - '#383e4b'
+  manual_tags:
+  - math
+  - education
+  - dark
+  - chalkboard
+  - sketch
+  path: assets/brand/trigonometry.png
+  resolution: 1920x1200
+40a6daf1ee65ae5c1806e7cfe17c9acd:
+  auto_tags:
+  - abstract
+  colors:
+  - '#212120'
+  - '#38588b'
+  - '#262a32'
+  manual_tags:
+  - vector
+  - material-design
+  - blue
+  - abstract
+  - waves
+  path: assets/abstract/wallpaper3-dark.png
+  resolution: 2560x1440
+4d355357b64427fe66c2b09eae8bdaa9:
+  auto_tags:
+  - anime
+  colors:
+  - '#312d23'
+  - '#705b46'
+  - '#f2e8db'
+  manual_tags:
+  - lofi
+  - workspace
+  - tech
+  - plants
+  - study
+  path: assets/anime/00339.jpg
+  resolution: 7680x4320
+4f26454e6be43efaaac951ec4cb1babf:
+  auto_tags:
+  - anime
+  colors:
+  - '#444d5f'
+  - '#8b919e'
+  - '#767e8c'
+  manual_tags:
+  - onepiece
+  - vector
+  - minimal
+  - gray
+  - anime
+  path: assets/anime/wano_vector.png
+  resolution: 8000x4500
+58002a6e3090aeea211f65844584b1b7:
+  auto_tags:
+  - space
+  colors:
+  - '#0d122c'
+  - '#7f5665'
+  - '#3a1e34'
+  manual_tags:
+  - astronaut
+  - gravity
+  - space
+  - realistic
+  - dark
+  path: assets/space/cosmonaut-in-open-space-art-desktop-wallpaper.jpg
+  resolution: 3840x2160
+622d647be943501c7468b41761a43005:
+  auto_tags:
+  - space
+  colors:
+  - '#2d333f'
+  - '#545a66'
+  - '#999faa'
+  manual_tags:
+  - pixelart
+  - moon
+  - black
+  - minimal
+  - phase
+  path: assets/space/moon.png
+  resolution: 2560x1500
+691a212d088302352f9d7abe2d18bf9f:
+  auto_tags:
+  - brand
+  colors:
+  - '#1e1e2e'
+  - '#485c6f'
+  - '#7aa8c8'
+  manual_tags:
+  - os
+  - linux
+  - windows
+  - mac
+  - icons
+  path: assets/brand/various-os-1-4k.png
+  resolution: 3840x2160
+6b9b34a28a0f1f0780c06fbe6f9e831c:
+  auto_tags:
+  - nature
+  colors:
+  - '#211e36'
+  - '#471e39'
+  - '#2e3669'
+  manual_tags:
+  - art
+  - red
+  - dramatic
+  - dark
+  - clouds
+  path: assets/nature/00271.png
+  resolution: 1920x1080
+70b66b7fbeb96b7a6b972cb6558ce36e:
+  auto_tags:
+  - games
+  colors:
+  - '#131c25'
+  - '#16231d'
+  - '#445764'
+  manual_tags:
+  - minecraft
+  - realistic
+  - village
+  - water
+  - night
+  path: assets/games/village_pape_by_dmitryalexander_dfohgkh.png
+  resolution: 1920x1080
+7949496c55f344fd31a31bda9158479c:
+  auto_tags:
+  - anime
+  colors:
+  - '#fe5153'
+  - '#84695c'
+  - '#eae4e0'
+  manual_tags:
+  - glitch
+  - dark
+  - red
+  - portrait
+  - edgy
+  path: assets/anime/00266.png
+  resolution: 2012x1132
+8756ca32c4e3019536d98578c3f0f5ab:
+  auto_tags:
+  - anime
+  colors:
+  - '#506c86'
+  - '#c6cbe6'
+  - '#8699b5'
+  manual_tags:
+  - evangelion
+  - rei
+  - moon
+  - pastel
+  - surreal
+  path: assets/anime/00180.jpg
+  resolution: 7680x4320
+8a01197801adf3184c96e1502251ffbf:
+  auto_tags:
+  - anime
+  colors:
+  - '#7facd5'
+  - '#bdd3e3'
+  - '#efd0dd'
+  manual_tags:
+  - scenery
+  - sky
+  - clouds
+  - bright
+  - makoto-shinkai-style
+  path: assets/anime/landscape-girl-under-cherry-blossoms-desktop-wallpaper.jpg
+  resolution: 3840x2160
+8fe4b46574970fdbb91a3aa39152e6f9:
+  auto_tags:
+  - abstract
+  colors:
+  - '#081b2a'
+  - '#c99a73'
+  - '#739ad2'
+  manual_tags:
+  - colorful
+  - 3d
+  - object
+  - surreal
+  - vibrant
+  path: assets/abstract/00183.jpg
+  resolution: 7680x4320
+90dffd65fc033f7ccfce815ca8c4740e:
+  auto_tags:
+  - space
+  colors:
+  - '#122332'
+  - '#456372'
+  - '#69553e'
+  manual_tags:
+  - typography
+  - funny
+  - space
+  - dark
+  - text
+  path: assets/space/needing-space.jpg
+  resolution: 2500x1280
+95e490fe8703b6ef1d9cb7bebf228faa:
+  auto_tags:
+  - abstract
+  colors:
+  - '#565274'
+  - '#988cc1'
+  - '#323432'
+  manual_tags:
+  - pattern
+  - purple
+  - texture
+  - cute
+  path: assets/abstract/00297.jpg
+  resolution: 2388x1668
+96bbbc65d71c606f32bb57c935910a87:
+  auto_tags:
+  - abstract
+  colors:
+  - '#f8d0b3'
+  - '#cc9e8a'
+  - '#ac625b'
+  manual_tags:
+  - minimal
+  - cute
+  - beige
+  - clean
+  path: assets/abstract/00337.png
+  resolution: 3200x1800
+a41ff35897223f0a137e3fd6573c6650:
+  auto_tags:
+  - brand
+  colors:
+  - '#1e1e2e'
+  - '#f9e2af'
+  - '#abe9b3'
+  manual_tags:
+  - windows
+  - logo
+  - minimal
+  - black
+  - dark
+  path: assets/brand/windows-black.png
+  resolution: 3840x2160
+a72103e340c32ea4afdf957dea5966bc:
+  auto_tags:
+  - abstract
+  colors:
+  - '#161320'
+  - '#60606e'
+  - '#9496a5'
+  manual_tags:
+  - nord
+  - minimal
+  - cat
+  - animal
+  - dark
+  path: assets/abstract/nord_minimal_cat.png
+  resolution: 1920x1080
+a7353133a51964e77c1194e2a7246bfb:
+  auto_tags:
+  - games
+  colors:
+  - '#2e2f75'
+  - '#0f1e5a'
+  - '#844a91'
+  manual_tags:
+  - pixelart
+  - city
+  - night
+  - purple
+  - cyberpunk
+  path: assets/games/alejagalesa-the-beach-neighborhood.jpg
+  resolution: 3840x2160
+b88d24460ee6cc7b1000610d7bbea09f:
+  auto_tags:
+  - brand
+  colors:
+  - '#0a0a09'
+  - '#0a0b0a'
+  - '#090809'
+  manual_tags:
+  - windows
+  - microsoft
+  - logo
+  - blue
+  - modern
+  path: assets/brand/win-11.png
+  resolution: 1920x1200
+b992cbb5d41741b154c552d99a285dd4:
+  auto_tags:
+  - abstract
+  colors:
+  - '#2e3440'
+  - '#403657'
+  - '#70428d'
+  manual_tags:
+  - aesthetic
+  - collage
+  - grid
+  - purple
+  - retro
+  path: assets/abstract/bunny.png
+  resolution: 2560x1440
+bd337e2a90b3282dfa379c2fe7443bfa:
+  auto_tags:
+  - anime
+  colors:
+  - '#615953'
+  - '#363330'
+  - '#a19991'
+  manual_tags:
+  - lofi
+  - cozy
+  - interior
+  - anime
+  - bedroom
+  path: assets/anime/00090.jpg
+  resolution: 1920x1080
+bda785ea10aafec7d7316be039d47b9f:
+  auto_tags:
+  - nature
+  colors:
+  - '#8caeb2'
+  - '#98bab7'
+  - '#4e6373'
+  manual_tags:
+  - pixelart
+  - mountain
+  - winter
+  - snowy
+  - minimal
+  path: assets/nature/00111.jpg
+  resolution: 7680x4320
+be40af84f326fe3f660450fabdf463c1:
+  auto_tags:
+  - abstract
+  colors:
+  - '#4e5173'
+  - '#9395b8'
+  - '#74749a'
+  manual_tags:
+  - minimal
+  - vector
+  - gray
+  - lonely
+  - silhouette
+  path: assets/abstract/minimal_nord_guy.png
+  resolution: 1920x1080
+c0d3425a832e6d25e849f9fa18ebd33a:
+  auto_tags:
+  - abstract
+  colors:
+  - '#2f333e'
+  - '#575a62'
+  - '#96989c'
+  manual_tags:
+  - wireframe
+  - 3d
+  - minimal
+  - dark
+  - gray
+  path: assets/abstract/00146.jpg
+  resolution: 7680x4320
+c66e0f6efa1f638239ff5d24cfbfebeb:
+  auto_tags:
+  - anime
+  colors:
+  - '#77a0d4'
+  - '#c5d8f1'
+  - '#495f97'
+  manual_tags:
+  - sakura
+  - pink
+  - nature
+  - floral
+  - scenery
+  path: assets/anime/P82En-cherry-blossom-mountain-range.jpg
+  resolution: 3840x2160
+ded006085750dc9185532272e257b8c9:
+  auto_tags:
+  - games
+  colors:
+  - '#475a6f'
+  - '#203048'
+  - '#83b1c9'
+  manual_tags:
+  - minecraft
+  - architecture
+  - white
+  - bright
+  - water
+  path: assets/games/wallhaven-jx13zp.jpg
+  resolution: 8192x4320
+e7322646f21cd964b32accc69f02a499:
+  auto_tags:
+  - abstract
+  colors:
+  - '#131021'
+  - '#f372d4'
+  - '#f4fefe'
+  manual_tags:
+  - minimal
+  - vector
+  - flat
+  - purple
+  - surreal
+  path: assets/abstract/00362.png
+  resolution: 3640x2048
+f20b3a9f882617e4b321b69eca0e2f6a:
+  auto_tags:
+  - nature
+  colors:
+  - '#081d2b'
+  - '#37657b'
+  - '#828192'
+  manual_tags:
+  - aenami
+  - sunset
+  - road
+  - orange
+  - art
+  path: assets/nature/alena-aenami-away.jpg
+  resolution: 3840x2160
+f3d125168763c001cb2bfc103f90da55:
+  auto_tags:
+  - abstract
+  colors:
+  - '#282838'
+  - '#3b2f3d'
+  - '#4a4a5b'
+  manual_tags:
+  - geometric
+  - surreal
+  - desert
+  - dark
+  - orange
+  path: assets/abstract/4k-Geometric-mountain-inside-glowing-pink-pyramid.jpg
+  resolution: 3840x2160
+f5526d432c04d62722caa58882b855e1:
+  auto_tags:
+  - nature
+  colors:
+  - '#141f49'
+  - '#464f83'
+  - '#27356c'
+  manual_tags:
+  - aenami
+  - blue-hour
+  - night
+  - street
+  - melancholic
+  path: assets/nature/alena-aenami-blue-hour.jpg
+  resolution: 3840x2160
+fbdf1fa37cc29498d530536a5de66beb:
+  auto_tags:
+  - nature
+  colors:
+  - '#6a5ad9'
+  - '#b39bf5'
+  - '#e2a0e9'
+  manual_tags:
+  - aenami
+  - clouds
+  - pink
+  - dreamy
+  - sky
+  path: assets/nature/alena-aenami-clouds.jpg
+  resolution: 7680x4320
