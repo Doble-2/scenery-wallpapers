@@ -9,33 +9,33 @@
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?style=for-the-badge&logo=python&logoColor=white)
 
 <p align="center">
-  <em>Organiza, indexa y despliega tu colección de fondos de pantalla con la potencia de CLI.</em>
+    <em>Organize, index, and deploy your wallpaper collection with the power of the CLI.</em>
 </p>
 
-<!-- TODO: Replace placeholder with actual screenshot -->
+<!-- TODO: Replace placeholder with an actual screenshot -->
 <img src="cli-preview.png" alt="Scenery CLI Demo" width="50%">
 
 </div>
 
 ---
 
-## ⚡ ¿Qué es Scenery?
+## ⚡ What is Scenery?
 
-**Scenery** no es solo una carpeta de imágenes. Es un motor de indexado inteligente diseñado para entornos minimalistas (**Arch Linux, Hyprland, Sway**). 
+**Scenery** isn’t just an image folder. It’s an intelligent indexing engine designed for minimalist setups (**Arch Linux, Hyprland, Sway**).
 
-Resuelve el caos de tener miles de imágenes con nombres como `wallhaven-8392.jpg`. Scenery analiza tus imágenes, extrae sus colores predominantes, calcula su resolución y te permite inyectarlas en tu escritorio con comandos simples.
+It fixes the chaos of having thousands of images named like `wallhaven-8392.jpg`. Scenery analyzes your images, extracts dominant colors, computes their resolution, and lets you inject them into your desktop with simple commands.
 
-### 🚀 Características "Galaxy Brain"
+### 🚀 “Galaxy Brain” Features
 
-* **🔍 Búsqueda Visual CLI:** Una interfaz hermosa impulsada por `Rich` que muestra metadatos y previsualizaciones en terminal.
-* **🎨 Extracción de Color:** Detecta automáticamente si un wallpaper es `dark`, `red` o `nord` mediante análisis de paleta.
-* **🛡️ Integridad MD5:** ¿Moviste archivos? ¿Renombraste carpetas? Scenery usa hashes, no nombres, así que tu base de datos nunca se rompe.
-* **🤖 Importación Inteligente:** Escanea recursivamente tu vieja carpeta de wallpapers, detecta duplicados y organiza todo automáticamente.
-* **pipe-friendly:** Diseñado para encadenarse. `scenery get` devuelve rutas limpias, perfectas para `swww`, `feh` o `hyprpaper`.
+* **🔍 Visual CLI Search:** A beautiful `Rich`-powered UI that shows metadata and terminal previews.
+* **🎨 Color Extraction:** Automatically detects whether a wallpaper is `dark`, `red`, or `nord` through palette analysis.
+* **🛡️ MD5 Integrity:** Moved files? Renamed folders? Scenery uses hashes, not names, so your database never breaks.
+* **🤖 Smart Import:** Recursively scans your old wallpaper folder, detects duplicates, and organizes everything automatically.
+* **pipe-friendly:** Designed for chaining. `scenery get` outputs clean paths, perfect for `swww`, `feh`, or `hyprpaper`.
 
 ---
 
-## 🖼️ Previews (colección actual)
+## 🖼️ Previews (current collection)
 
 <p align="center">
     <a href="assets/games/cozy-minecraft.png"><img src="assets/games/cozy-minecraft.png" width="24%" alt="cozy-minecraft" /></a>
@@ -53,26 +53,26 @@ Resuelve el caos de tener miles de imágenes con nombres como `wallhaven-8392.jp
 
 ---
 
-## 🛠️ Stack Tecnológico
+## 🛠️ Tech Stack
 
-Construido con librerías modernas para asegurar estabilidad y velocidad:
+Built with modern libraries to ensure stability and speed:
 
-* **[Typer](https://typer.tiangolo.com/):** Para una CLI robusta y autocompletable.
-* **[Rich](https://rich.readthedocs.io/):** Para una UI de terminal hermosa.
-* **[Pillow](https://python-pillow.org/):** Procesamiento de imágenes.
-* **[Colorgram](https://github.com/obskyr/colorgram.py):** Extracción de paletas de color.
+* **[Typer](https://typer.tiangolo.com/):** For a robust CLI with autocomplete.
+* **[Rich](https://rich.readthedocs.io/):** For a beautiful terminal UI.
+* **[Pillow](https://python-pillow.org/):** Image processing.
+* **[Colorgram](https://github.com/obskyr/colorgram.py):** Color palette extraction.
 
 ---
 
-## 📦 Instalación Rápida
+## 📦 Quick Install
 
-1.  **Clonar el repositorio:**
+1.  **Clone the repository:**
     ```bash
     git clone https://github.com/Doble-2/scenery-wallpapers.git
     cd scenery-wallpapers
     ```
 
-2.  **Preparar el entorno (recomendado en Arch por PEP 668):**
+2.  **Set up the environment (recommended on Arch due to PEP 668):**
     ```bash
     python -m venv .venv
     source .venv/bin/activate
@@ -80,90 +80,90 @@ Construido con librerías modernas para asegurar estabilidad y velocidad:
     python -m pip install -r requirements.txt
     ```
 
-**Opcional (preview en terminal):**
+**Optional (terminal preview):**
 ```bash
 sudo pacman -S chafa
 ```
 
-3.  **Configurar Rutas:**
-    Crea tu archivo `.env` para proteger tu privacidad.
+3.  **Configure Paths:**
+    Create your `.env` file to protect your privacy.
     ```bash
     cp .env.example .env
-    # Edita .env y pon la ruta de tu carpeta vieja de wallpapers
+    # Edit .env and set the path to your old wallpapers folder
 
-    # IMPORTANTE: Usa rutas absolutas (ej: /home/tu-usuario/Pictures/Wallpapers)
+    # IMPORTANT: Use absolute paths (e.g. /home/your-user/Pictures/Wallpapers)
     ```
 
 ---
 
-## 🎮 Guía de Uso
+## 🎮 Usage Guide
 
-Asegúrate de tener el entorno activado. Aquí tienes el flujo de trabajo típico de un Arquitecto:
+Make sure your environment is activated. Here’s the typical workflow of an Architect:
 
-### 1. Ingesta de Datos (Import)
-Trae tus viejos fondos de pantalla al siglo XXI. Scenery los copiará, evitará duplicados y organizará la estructura.
+### 1. Data Ingestion (Import)
+Bring your old wallpapers into the 21st century. Scenery will copy them, avoid duplicates, and organize the structure.
 ```bash
 python scenery.py import --verbose
 ```
 
-### 2. Indexado (Index)
-Analiza los archivos en `assets/`, extrae colores y genera la base de datos `manifest.yaml`.
+### 2. Indexing (Index)
+Analyzes files in `assets/`, extracts colors, and generates the `manifest.yaml` database.
 ```bash
 python scenery.py index
 ```
 
-### 3. Búsqueda y Filtrado
-¿Buscas algo oscuro para codear de noche?
+### 3. Search and Filtering
+Looking for something dark to code at night?
 ```bash
 python scenery.py search --tag dark --tag minimalist
 ```
-Salida por defecto (más simple): nombre clickeable, resolución, tags y colores.
+Default output (simpler): clickable name, resolution, tags, and colors.
 
-Flags útiles:
+Useful flags:
 ```bash
-# Ver preview (usa chafa si estás en VS Code terminal)
+# Show preview (uses chafa if you’re in the VS Code terminal)
 python scenery.py search --tag minecraft --preview
 
-# Controlar tamaño del preview
+# Control preview size
 python scenery.py search --tag minecraft --preview --preview-width 50 --preview-height 12
 
-# Mostrar columnas extra (si las necesitás)
+# Show extra columns (if you need them)
 python scenery.py search --tag minecraft --show-path --show-id
 ```
 
-### 4. Integración (La Magia)
-Usa scenery dentro de tus scripts de Hyprland o configuración de inicio.
+### 4. Integration (The Magic)
+Use scenery inside your Hyprland scripts or startup configuration.
 
-**Ejemplo: Cambiar fondo aleatorio con SWWW**
+**Example: Change to a random wallpaper with SWWW**
 ```bash
 swww img $(python scenery.py get --random) --transition-type grow
 ```
 
-**Ejemplo: Fondo específico de tema "Nord"**
+**Example: Specific “Nord” themed wallpaper**
 ```bash
 swww img $(python scenery.py get --tag "nord" --random)
 ```
 
 ---
 
-## 📂 Estructura del Repositorio
+## 📂 Repository Structure
 
 ```plaintext
 scenery-wallpapers/
-├── assets/          # 🖼️ Tu santuario de imágenes (Gestionado por Scenery)
+├── assets/          # 🖼️ Your image sanctuary (managed by Scenery)
 ├── src/             # 🧠 Lógica del Core y CLI
-├── manifest.yaml    # 🗃️ Base de datos portable (YAML)
+├── manifest.yaml    # 🗃️ Portable database (YAML)
 └── scenery.py       # 🚀 Entry point
 ```
 
-## 🤝 Contribuciones
+## 🤝 Contributing
 
-¿Tienes una idea para mejorar el algoritmo de color o soportar más formatos? ¡Los PRs son bienvenidos!
+Got an idea to improve the color algorithm or support more formats? PRs are welcome!
 
-1.  Haz un Fork.
-2.  Crea tu rama (`git checkout -b feature/AmazingFeature`).
+1.  Fork the repo.
+2.  Create your branch (`git checkout -b feature/AmazingFeature`).
 3.  Commit (`git commit -m 'Add AmazingFeature'`).
 4.  Push (`git push origin feature/AmazingFeature`).
-5.  Abre un Pull Request.
+5.  Open a Pull Request.
 
-<div align="center"> Creado con 🖤 y Python por <a href="https://github.com/Doble-2">Doble-2</a> </div>
+<div align="center"> Built with 🖤 and Python by <a href="https://github.com/Doble-2">Doble-2</a> </div>
