@@ -6,6 +6,7 @@ from pathlib import Path
 from typing import List, Dict, Tuple, Optional, Set
 from PIL import Image, UnidentifiedImageError
 from io import BytesIO
+from datetime import datetime
 
 from src.config import ALLOWED_EXTENSIONS, MANIFEST_PATH, THUMBNAIL_SIZE
 from src.utils import get_logger
@@ -44,7 +45,9 @@ def extract_metadata(file_path: Path) -> Dict:
     """Extracts resolution and dominant colors."""
     meta = {
         "resolution": "Unknown",
-        "colors": []
+        "colors": [],
+        "date_added": datetime.fromtimestamp(file_path.stat().st_mtime).strftime("%Y-%m-%d"),
+        "filename": file_path.name,
     }
     
     try:
@@ -70,7 +73,6 @@ def extract_metadata(file_path: Path) -> Dict:
                 rgb = color.rgb
                 hex_colors.append(f"#{rgb.r:02x}{rgb.g:02x}{rgb.b:02x}")
             meta["colors"] = hex_colors
-
     except Exception as e:
         logger.error(f"Error extracting metadata for {file_path}: {e}")
     
@@ -197,20 +199,26 @@ class WallpaperManager:
                 # For colors, it's slow. If we have them, skip? 
                 # Let's check if 'resolution' and 'colors' are present.
                 
-                if "resolution" not in current_entry or "colors" not in current_entry:
+                if "resolution" not in current_entry or "colors" not in current_entry or "date_added" not in current_entry or "filename" not in current_entry:
                     meta = extract_metadata(file_path)
                     resolution = meta["resolution"]
                     colors = meta["colors"]
+                    date_added = meta["date_added"]
+                    filename = file_path.name
                 else:
                     resolution = current_entry["resolution"]
                     colors = current_entry["colors"]
+                    date_added = current_entry["date_added"]
+                    filename = current_entry["filename"]
 
                 self.manifest[md5] = {
                     "path": stored_path, # Update path in case it moved
                     "resolution": resolution,
                     "colors": colors,
                     "auto_tags": auto_tags,
-                    "manual_tags": manual_tags
+                    "manual_tags": manual_tags,
+                    "date_added": date_added,
+                    "filename": filename
                 }
                 
             except Exception as e:

@@ -5,6 +5,8 @@
   - '#15161e'
   - '#848cd9'
   - '#d2955d'
+  date_added: '2026-01-22'
+  filename: platforms.png
   manual_tags: []
   path: assets/abstract/platforms.png
   resolution: 1920x1080
@@ -15,12 +17,9 @@
   - '#1e0c18'
   - '#141921'
   - '#351d13'
-  manual_tags:
-  - isometric
-  - interior
-  - gaming
-  - cozy
-  - lofi
+  date_added: '2026-01-22'
+  filename: room2.jpg
+  manual_tags: []
   path: assets/games/room2.jpg
   resolution: 3443x1440
 03dabb5c0a59a6e469b29a071c064d3d:
@@ -30,12 +29,9 @@
   - '#2d333f'
   - '#5a5e68'
   - '#dfe2e6'
-  manual_tags:
-  - cyber
-  - nord
-  - eye
-  - tech
-  - minimal
+  date_added: '2026-01-22'
+  filename: anime-eye-nord.png
+  manual_tags: []
   path: assets/brand/anime-eye-nord.png
   resolution: 4208x2392
 0c6e93c6e3a021fbf2101d2408b2b167:
@@ -45,12 +41,9 @@
   - '#222532'
   - '#535869'
   - '#665a64'
-  manual_tags:
-  - sci-fi
-  - interior
-  - window
-  - space
-  - dark
+  date_added: '2026-01-22'
+  filename: 00367.png
+  manual_tags: []
   path: assets/space/00367.png
   resolution: 3700x2480
 10c4b6e39be6e4f6d40a9dece589633d:
@@ -60,12 +53,9 @@
   - '#271638'
   - '#c092b3'
   - '#69568f'
-  manual_tags:
-  - game
-  - desert
-  - minimal
-  - orange
-  - adventure
+  date_added: '2026-01-22'
+  filename: odysee.jpg
+  manual_tags: []
   path: assets/games/odysee.jpg
   resolution: 1920x1080
 1100e9630edc994c168b46b15ffc75f6:
@@ -75,11 +65,9 @@
   - '#35394e'
   - '#76584b'
   - '#545769'
-  manual_tags:
-  - nord
-  - interior
-  - minimal
-  - dark
+  date_added: '2026-01-01'
+  filename: wallpaper_nord_1.png
+  manual_tags: []
   path: assets/anime/wallpaper_nord_1.png
   resolution: 7680x4320
 13d10b1359f2710702ec567941ab8bff:
@@ -89,12 +77,9 @@
   - '#0b194a'
   - '#1862ae'
   - '#103582'
-  manual_tags:
-  - fluid
-  - abstract
-  - dark
-  - blue
-  - nebula
+  date_added: '2026-01-22'
+  filename: 4k-Blue-Galaxy-Waves-4K-Wallpaper.jpg
+  manual_tags: []
   path: assets/abstract/4k-Blue-Galaxy-Waves-4K-Wallpaper.jpg
   resolution: 3840x2160
 1635c491650700bb4d8f444664548dbe:
@@ -104,12 +89,9 @@
   - '#1e1e2e'
   - '#7ba7cb'
   - '#485e73'
-  manual_tags:
-  - archlinux
-  - branding
-  - minimal
-  - row
-  - dark
+  date_added: '2026-01-22'
+  filename: various-arch-2-4k.png
+  manual_tags: []
   path: assets/brand/various-arch-2-4k.png
   resolution: 3840x2160
 17166ceea921f555317631c972e6060b:
@@ -119,12 +101,9 @@
   - '#140455'
   - '#a20066'
   - '#58005c'
-  manual_tags:
-  - gradient
-  - fluid
-  - vector
-  - purple
-  - clean
+  date_added: '2026-01-22'
+  filename: minimal_gradient.png
+  manual_tags: []
   path: assets/abstract/minimal_gradient.png
   resolution: 3840x2160
 1ae49dead845f1797f1bd5c13f67cc2a:
@@ -134,11 +113,9 @@
   - '#031945'
   - '#06368d'
   - '#5ba8e2'
-  manual_tags:
-  - character
-  - 3d
-  - blue
-  - retro-futurism
+  date_added: '2026-01-22'
+  filename: astroboy.jpeg
+  manual_tags: []
   path: assets/space/astroboy.jpeg
   resolution: 5120x2880
 1fdfb6667a93cabedd92a5ad320ca366:
@@ -148,12 +125,9 @@
   - '#a183d9'
   - '#866eb7'
   - '#222235'
-  manual_tags:
-  - archlinux
-  - logo
-  - grid
-  - purple
-  - branding
+  date_added: '2026-01-22'
+  filename: arch_purple.png
+  manual_tags: []
   path: assets/brand/arch_purple.png
   resolution: 1920x1080
 207c3facf8b8acec4b131599010477f5:
@@ -163,12 +137,9 @@
   - '#f9e0c1'
   - '#302b23'
   - '#222329'
-  manual_tags:
-  - realistic
-  - sunset
-  - rock
-  - water
-  - orange
+  date_added: '2026-01-22'
+  filename: acoolrocket-dalle2-hokusai-non-prompt-landscape.png
+  manual_tags: []
   path: assets/nature/acoolrocket-dalle2-hokusai-non-prompt-landscape.png
   resolution: 3840x2160
 283c8f0c63478282e44e39d5189304d9:
@@ -178,12 +149,9 @@
   - '#09122d'
   - '#385693'
   - '#799dd2'
-  manual_tags:
-  - blackhole
-  - cosmic
-  - blue
-  - portal
-  - sci-fi
+  date_added: '2026-01-22'
+  filename: space-portal-galaxy-desktop-wallpaper.jpg
+  manual_tags: []
   path: assets/space/space-portal-galaxy-desktop-wallpaper.jpg
   resolution: 3840x2160
 2c36116295a5cf0d59d2055828c45197:
@@ -193,11 +161,9 @@
   - '#126ba4'
   - '#44bae3'
   - '#04335d'
-  manual_tags:
-  - underwater
-  - nature
-  - blue
-  - ocean
+  date_added: '2026-01-22'
+  filename: corals-fish-underwater-desktop-wallpaper.jpg
+  manual_tags: []
   path: assets/nature/corals-fish-underwater-desktop-wallpaper.jpg
   resolution: 3840x2160
 2e4cb5dc65fb8d1a442dc479b5e10bd2:
@@ -207,12 +173,9 @@
   - '#535c71'
   - '#8f969f'
   - '#1e1f42'
-  manual_tags:
-  - lofi
-  - rain
-  - window
-  - melancholic
-  - anime
+  date_added: '2026-01-22'
+  filename: 00087.jpg
+  manual_tags: []
   path: assets/anime/00087.jpg
   resolution: 1920x1080
 2e52286ee2dbfd8780ce488c4c728923:
@@ -222,12 +185,9 @@
   - '#101536'
   - '#282b79'
   - '#344c92'
-  manual_tags:
-  - fantasy
-  - forest
-  - magic
-  - purple
-  - dark
+  date_added: '2026-01-22'
+  filename: dc8530c-bdcf8466-625b-4a6e-aa76-222f2444b126.png
+  manual_tags: []
   path: assets/nature/dc8530c-bdcf8466-625b-4a6e-aa76-222f2444b126.png
   resolution: 3273x1832
 3116323d97166224d07eb1f78ff51960:
@@ -237,12 +197,9 @@
   - '#1d2932'
   - '#416e51'
   - '#aaac79'
-  manual_tags:
-  - ghibli
-  - nature
-  - cottagecore
-  - bright
-  - green
+  date_added: '2026-01-22'
+  filename: 00335.jpg
+  manual_tags: []
   path: assets/anime/00335.jpg
   resolution: 1728x1296
 38362b8ceef69e037c5a01e892a2c5f5:
@@ -252,12 +209,9 @@
   - '#60b5ca'
   - '#4e5785'
   - '#2e112f'
-  manual_tags:
-  - vibrant
-  - water
-  - blue
-  - fish
-  - colorful
+  date_added: '2026-01-22'
+  filename: 00357.png
+  manual_tags: []
   path: assets/anime/00357.png
   resolution: 1920x1080
 38f0d99c14a19ba5036065351992cf88:
@@ -267,12 +221,9 @@
   - '#4f5682'
   - '#7d5e73'
   - '#e08c49'
-  manual_tags:
-  - minecraft
-  - sunset
-  - cozy
-  - ocean
-  - game
+  date_added: '2026-01-22'
+  filename: cozy-minecraft.png
+  manual_tags: []
   path: assets/games/cozy-minecraft.png
   resolution: 3840x2160
 3fde5d1b4f0e655acdfbcfa7a29bfbed:
@@ -282,12 +233,9 @@
   - '#2e3440'
   - '#515762'
   - '#383e4b'
-  manual_tags:
-  - math
-  - education
-  - dark
-  - chalkboard
-  - sketch
+  date_added: '2026-01-22'
+  filename: trigonometry.png
+  manual_tags: []
   path: assets/brand/trigonometry.png
   resolution: 1920x1200
 40a6daf1ee65ae5c1806e7cfe17c9acd:
@@ -297,12 +245,9 @@
   - '#212120'
   - '#38588b'
   - '#262a32'
-  manual_tags:
-  - vector
-  - material-design
-  - blue
-  - abstract
-  - waves
+  date_added: '2026-01-22'
+  filename: wallpaper3-dark.png
+  manual_tags: []
   path: assets/abstract/wallpaper3-dark.png
   resolution: 2560x1440
 4418a381666c82fb7a01939360852843:
@@ -312,6 +257,8 @@
   - '#1e1e2e'
   - '#81a0c0'
   - '#bed7ef'
+  date_added: '2026-01-26'
+  filename: various-os-3-4k.png
   manual_tags: []
   path: assets/brand/various-os-3-4k.png
   resolution: 3840x2160
@@ -322,6 +269,8 @@
   - '#142331'
   - '#325d7c'
   - '#25425c'
+  date_added: '2026-01-26'
+  filename: japan.png
   manual_tags: []
   path: assets/nature/japan.png
   resolution: 1920x1080
@@ -332,12 +281,9 @@
   - '#312d23'
   - '#705b46'
   - '#f2e8db'
-  manual_tags:
-  - lofi
-  - workspace
-  - tech
-  - plants
-  - study
+  date_added: '2026-01-22'
+  filename: 00339.jpg
+  manual_tags: []
   path: assets/anime/00339.jpg
   resolution: 7680x4320
 4f26454e6be43efaaac951ec4cb1babf:
@@ -347,12 +293,9 @@
   - '#444d5f'
   - '#8b919e'
   - '#767e8c'
-  manual_tags:
-  - onepiece
-  - vector
-  - minimal
-  - gray
-  - anime
+  date_added: '2026-01-22'
+  filename: wano_vector.png
+  manual_tags: []
   path: assets/anime/wano_vector.png
   resolution: 8000x4500
 50aa007ce9b667d9553ab860b6092ef9:
@@ -362,6 +305,8 @@
   - '#2d333f'
   - '#9399a3'
   - '#585e69'
+  date_added: '2026-01-26'
+  filename: camp_day.png
   manual_tags: []
   path: assets/abstract/camp_day.png
   resolution: 2880x1800
@@ -372,12 +317,9 @@
   - '#0d122c'
   - '#7f5665'
   - '#3a1e34'
-  manual_tags:
-  - astronaut
-  - gravity
-  - space
-  - realistic
-  - dark
+  date_added: '2026-01-22'
+  filename: cosmonaut-in-open-space-art-desktop-wallpaper.jpg
+  manual_tags: []
   path: assets/space/cosmonaut-in-open-space-art-desktop-wallpaper.jpg
   resolution: 3840x2160
 622d647be943501c7468b41761a43005:
@@ -387,12 +329,9 @@
   - '#2d333f'
   - '#545a66'
   - '#999faa'
-  manual_tags:
-  - pixelart
-  - moon
-  - black
-  - minimal
-  - phase
+  date_added: '2026-01-22'
+  filename: moon.png
+  manual_tags: []
   path: assets/space/moon.png
   resolution: 2560x1500
 641b76f1c67f706262ecaa01d2d017d4:
@@ -402,6 +341,8 @@
   - '#363332'
   - '#5a524c'
   - '#4f6964'
+  date_added: '2026-01-26'
+  filename: gruvbox_room.png
   manual_tags: []
   path: assets/nature/gruvbox_room.png
   resolution: 1920x1081
@@ -412,12 +353,9 @@
   - '#1e1e2e'
   - '#485c6f'
   - '#7aa8c8'
-  manual_tags:
-  - os
-  - linux
-  - windows
-  - mac
-  - icons
+  date_added: '2026-01-22'
+  filename: various-os-1-4k.png
+  manual_tags: []
   path: assets/brand/various-os-1-4k.png
   resolution: 3840x2160
 6b9b34a28a0f1f0780c06fbe6f9e831c:
@@ -427,12 +365,9 @@
   - '#211e36'
   - '#471e39'
   - '#2e3669'
-  manual_tags:
-  - art
-  - red
-  - dramatic
-  - dark
-  - clouds
+  date_added: '2026-01-22'
+  filename: 00271.png
+  manual_tags: []
   path: assets/nature/00271.png
   resolution: 1920x1080
 6c3f2ff09669b293394ff32397d7b1de:
@@ -442,6 +377,8 @@
   - '#066577'
   - '#eee2bd'
   - '#82a691'
+  date_added: '2026-01-26'
+  filename: my-neighbor-totoro-sunflowers.png
   manual_tags: []
   path: assets/nature/my-neighbor-totoro-sunflowers.png
   resolution: 1920x1080
@@ -452,6 +389,8 @@
   - '#343e45'
   - '#f86c7c'
   - '#51684f'
+  date_added: '2026-01-26'
+  filename: arch-peace.png
   manual_tags: []
   path: assets/brand/arch-peace.png
   resolution: 4444x2500
@@ -462,12 +401,9 @@
   - '#131c25'
   - '#16231d'
   - '#445764'
-  manual_tags:
-  - minecraft
-  - realistic
-  - village
-  - water
-  - night
+  date_added: '2026-01-22'
+  filename: village_pape_by_dmitryalexander_dfohgkh.png
+  manual_tags: []
   path: assets/games/village_pape_by_dmitryalexander_dfohgkh.png
   resolution: 1920x1080
 7949496c55f344fd31a31bda9158479c:
@@ -477,12 +413,9 @@
   - '#fe5153'
   - '#84695c'
   - '#eae4e0'
-  manual_tags:
-  - glitch
-  - dark
-  - red
-  - portrait
-  - edgy
+  date_added: '2026-01-22'
+  filename: 00266.png
+  manual_tags: []
   path: assets/anime/00266.png
   resolution: 2012x1132
 8756ca32c4e3019536d98578c3f0f5ab:
@@ -492,12 +425,9 @@
   - '#506c86'
   - '#c6cbe6'
   - '#8699b5'
-  manual_tags:
-  - evangelion
-  - rei
-  - moon
-  - pastel
-  - surreal
+  date_added: '2026-01-22'
+  filename: 00180.jpg
+  manual_tags: []
   path: assets/anime/00180.jpg
   resolution: 7680x4320
 8a01197801adf3184c96e1502251ffbf:
@@ -507,12 +437,9 @@
   - '#7facd5'
   - '#bdd3e3'
   - '#efd0dd'
-  manual_tags:
-  - scenery
-  - sky
-  - clouds
-  - bright
-  - makoto-shinkai-style
+  date_added: '2026-01-22'
+  filename: landscape-girl-under-cherry-blossoms-desktop-wallpaper.jpg
+  manual_tags: []
   path: assets/anime/landscape-girl-under-cherry-blossoms-desktop-wallpaper.jpg
   resolution: 3840x2160
 8fe4b46574970fdbb91a3aa39152e6f9:
@@ -522,12 +449,9 @@
   - '#081b2a'
   - '#c99a73'
   - '#739ad2'
-  manual_tags:
-  - colorful
-  - 3d
-  - object
-  - surreal
-  - vibrant
+  date_added: '2026-01-22'
+  filename: 00183.jpg
+  manual_tags: []
   path: assets/abstract/00183.jpg
   resolution: 7680x4320
 90dffd65fc033f7ccfce815ca8c4740e:
@@ -537,12 +461,9 @@
   - '#122332'
   - '#456372'
   - '#69553e'
-  manual_tags:
-  - typography
-  - funny
-  - space
-  - dark
-  - text
+  date_added: '2026-01-22'
+  filename: needing-space.jpg
+  manual_tags: []
   path: assets/space/needing-space.jpg
   resolution: 2500x1280
 95e490fe8703b6ef1d9cb7bebf228faa:
@@ -552,11 +473,9 @@
   - '#565274'
   - '#988cc1'
   - '#323432'
-  manual_tags:
-  - pattern
-  - purple
-  - texture
-  - cute
+  date_added: '2026-01-22'
+  filename: 00297.jpg
+  manual_tags: []
   path: assets/abstract/00297.jpg
   resolution: 2388x1668
 96bbbc65d71c606f32bb57c935910a87:
@@ -566,11 +485,9 @@
   - '#f8d0b3'
   - '#cc9e8a'
   - '#ac625b'
-  manual_tags:
-  - minimal
-  - cute
-  - beige
-  - clean
+  date_added: '2026-01-22'
+  filename: 00337.png
+  manual_tags: []
   path: assets/abstract/00337.png
   resolution: 3200x1800
 a41ff35897223f0a137e3fd6573c6650:
@@ -580,12 +497,9 @@ a41ff35897223f0a137e3fd6573c6650:
   - '#1e1e2e'
   - '#f9e2af'
   - '#abe9b3'
-  manual_tags:
-  - windows
-  - logo
-  - minimal
-  - black
-  - dark
+  date_added: '2026-01-22'
+  filename: windows-black.png
+  manual_tags: []
   path: assets/brand/windows-black.png
   resolution: 3840x2160
 a72103e340c32ea4afdf957dea5966bc:
@@ -595,12 +509,9 @@ a72103e340c32ea4afdf957dea5966bc:
   - '#161320'
   - '#60606e'
   - '#9496a5'
-  manual_tags:
-  - nord
-  - minimal
-  - cat
-  - animal
-  - dark
+  date_added: '2026-01-22'
+  filename: nord_minimal_cat.png
+  manual_tags: []
   path: assets/abstract/nord_minimal_cat.png
   resolution: 1920x1080
 a7353133a51964e77c1194e2a7246bfb:
@@ -610,12 +521,9 @@ a7353133a51964e77c1194e2a7246bfb:
   - '#2e2f75'
   - '#0f1e5a'
   - '#844a91'
-  manual_tags:
-  - pixelart
-  - city
-  - night
-  - purple
-  - cyberpunk
+  date_added: '2026-01-22'
+  filename: alejagalesa-the-beach-neighborhood.jpg
+  manual_tags: []
   path: assets/games/alejagalesa-the-beach-neighborhood.jpg
   resolution: 3840x2160
 b65eff26b77ac5dcbbf11e0708b30e8a:
@@ -625,6 +533,8 @@ b65eff26b77ac5dcbbf11e0708b30e8a:
   - '#faf0c6'
   - '#502445'
   - '#622b44'
+  date_added: '2026-01-26'
+  filename: beige_tree.png
   manual_tags: []
   path: assets/nature/beige_tree.png
   resolution: 1920x1080
@@ -635,12 +545,9 @@ b88d24460ee6cc7b1000610d7bbea09f:
   - '#0a0a09'
   - '#0a0b0a'
   - '#090809'
-  manual_tags:
-  - windows
-  - microsoft
-  - logo
-  - blue
-  - modern
+  date_added: '2026-01-22'
+  filename: win-11.png
+  manual_tags: []
   path: assets/brand/win-11.png
   resolution: 1920x1200
 b992cbb5d41741b154c552d99a285dd4:
@@ -650,12 +557,9 @@ b992cbb5d41741b154c552d99a285dd4:
   - '#2e3440'
   - '#403657'
   - '#70428d'
-  manual_tags:
-  - aesthetic
-  - collage
-  - grid
-  - purple
-  - retro
+  date_added: '2026-01-22'
+  filename: bunny.png
+  manual_tags: []
   path: assets/abstract/bunny.png
   resolution: 2560x1440
 bd337e2a90b3282dfa379c2fe7443bfa:
@@ -665,12 +569,9 @@ bd337e2a90b3282dfa379c2fe7443bfa:
   - '#615953'
   - '#363330'
   - '#a19991'
-  manual_tags:
-  - lofi
-  - cozy
-  - interior
-  - anime
-  - bedroom
+  date_added: '2026-01-22'
+  filename: 00090.jpg
+  manual_tags: []
   path: assets/anime/00090.jpg
   resolution: 1920x1080
 bda785ea10aafec7d7316be039d47b9f:
@@ -680,12 +581,9 @@ bda785ea10aafec7d7316be039d47b9f:
   - '#8caeb2'
   - '#98bab7'
   - '#4e6373'
-  manual_tags:
-  - pixelart
-  - mountain
-  - winter
-  - snowy
-  - minimal
+  date_added: '2026-01-22'
+  filename: 00111.jpg
+  manual_tags: []
   path: assets/nature/00111.jpg
   resolution: 7680x4320
 be40af84f326fe3f660450fabdf463c1:
@@ -695,12 +593,9 @@ be40af84f326fe3f660450fabdf463c1:
   - '#4e5173'
   - '#9395b8'
   - '#74749a'
-  manual_tags:
-  - minimal
-  - vector
-  - gray
-  - lonely
-  - silhouette
+  date_added: '2026-01-22'
+  filename: minimal_nord_guy.png
+  manual_tags: []
   path: assets/abstract/minimal_nord_guy.png
   resolution: 1920x1080
 c0d3425a832e6d25e849f9fa18ebd33a:
@@ -710,12 +605,9 @@ c0d3425a832e6d25e849f9fa18ebd33a:
   - '#2f333e'
   - '#575a62'
   - '#96989c'
-  manual_tags:
-  - wireframe
-  - 3d
-  - minimal
-  - dark
-  - gray
+  date_added: '2026-01-22'
+  filename: 00146.jpg
+  manual_tags: []
   path: assets/abstract/00146.jpg
   resolution: 7680x4320
 c66e0f6efa1f638239ff5d24cfbfebeb:
@@ -725,12 +617,9 @@ c66e0f6efa1f638239ff5d24cfbfebeb:
   - '#77a0d4'
   - '#c5d8f1'
   - '#495f97'
-  manual_tags:
-  - sakura
-  - pink
-  - nature
-  - floral
-  - scenery
+  date_added: '2026-01-22'
+  filename: P82En-cherry-blossom-mountain-range.jpg
+  manual_tags: []
   path: assets/anime/P82En-cherry-blossom-mountain-range.jpg
   resolution: 3840x2160
 ce5a8393f2cb533f54ab6156bbe91831:
@@ -740,6 +629,8 @@ ce5a8393f2cb533f54ab6156bbe91831:
   - '#302c40'
   - '#9ccbfb'
   - '#f5e3b0'
+  date_added: '2026-01-26'
+  filename: catppuccin-rainbow-arch.png
   manual_tags: []
   path: assets/brand/catppuccin-rainbow-arch.png
   resolution: 1920x1080
@@ -750,12 +641,9 @@ ded006085750dc9185532272e257b8c9:
   - '#475a6f'
   - '#203048'
   - '#83b1c9'
-  manual_tags:
-  - minecraft
-  - architecture
-  - white
-  - bright
-  - water
+  date_added: '2026-01-22'
+  filename: wallhaven-jx13zp.jpg
+  manual_tags: []
   path: assets/games/wallhaven-jx13zp.jpg
   resolution: 8192x4320
 df7d41974a3dd509bb96a9e81dd756d8:
@@ -765,6 +653,8 @@ df7d41974a3dd509bb96a9e81dd756d8:
   - '#0e2b40'
   - '#450d13'
   - '#13609d'
+  date_added: '2026-01-26'
+  filename: blue-red-4k.png
   manual_tags: []
   path: assets/abstract/blue-red-4k.png
   resolution: 1920x1080
@@ -775,12 +665,9 @@ e7322646f21cd964b32accc69f02a499:
   - '#131021'
   - '#f372d4'
   - '#f4fefe'
-  manual_tags:
-  - minimal
-  - vector
-  - flat
-  - purple
-  - surreal
+  date_added: '2026-01-22'
+  filename: 00362.png
+  manual_tags: []
   path: assets/abstract/00362.png
   resolution: 3640x2048
 e9ee4edce23a510009c045fff12daf45:
@@ -790,6 +677,8 @@ e9ee4edce23a510009c045fff12daf45:
   - '#5ea24c'
   - '#46757e'
   - '#457c56'
+  date_added: '2026-01-26'
+  filename: a_cartoon_of_a_house_on_a_cliff.png
   manual_tags: []
   path: assets/anime/a_cartoon_of_a_house_on_a_cliff.png
   resolution: 3840x2160
@@ -799,6 +688,8 @@ ea0d1e35dd847b4a1ce1f62eb3b46a46:
   colors:
   - '#212121'
   - '#4e4e4e'
+  date_added: '2026-01-26'
+  filename: 36592_serial_experiments_lain.png
   manual_tags: []
   path: assets/anime/36592_serial_experiments_lain.png
   resolution: 1920x1080
@@ -809,6 +700,8 @@ f10ae1a7480e56a398cc569cb9b4ee06:
   - '#020000'
   - '#138957'
   - '#1b7997'
+  date_added: '2026-01-26'
+  filename: dark_skulls.png
   manual_tags: []
   path: assets/games/dark_skulls.png
   resolution: 5120x2880
@@ -819,12 +712,9 @@ f20b3a9f882617e4b321b69eca0e2f6a:
   - '#081d2b'
   - '#37657b'
   - '#828192'
-  manual_tags:
-  - aenami
-  - sunset
-  - road
-  - orange
-  - art
+  date_added: '2026-01-22'
+  filename: alena-aenami-away.jpg
+  manual_tags: []
   path: assets/nature/alena-aenami-away.jpg
   resolution: 3840x2160
 f3d125168763c001cb2bfc103f90da55:
@@ -834,12 +724,9 @@ f3d125168763c001cb2bfc103f90da55:
   - '#282838'
   - '#3b2f3d'
   - '#4a4a5b'
-  manual_tags:
-  - geometric
-  - surreal
-  - desert
-  - dark
-  - orange
+  date_added: '2025-07-30'
+  filename: 4k-Geometric-mountain-inside-glowing-pink-pyramid.jpg
+  manual_tags: []
   path: assets/abstract/4k-Geometric-mountain-inside-glowing-pink-pyramid.jpg
   resolution: 3840x2160
 f5526d432c04d62722caa58882b855e1:
@@ -849,12 +736,9 @@ f5526d432c04d62722caa58882b855e1:
   - '#141f49'
   - '#464f83'
   - '#27356c'
-  manual_tags:
-  - aenami
-  - blue-hour
-  - night
-  - street
-  - melancholic
+  date_added: '2026-01-22'
+  filename: alena-aenami-blue-hour.jpg
+  manual_tags: []
   path: assets/nature/alena-aenami-blue-hour.jpg
   resolution: 3840x2160
 fbdf1fa37cc29498d530536a5de66beb:
@@ -864,11 +748,8 @@ fbdf1fa37cc29498d530536a5de66beb:
   - '#6a5ad9'
   - '#b39bf5'
   - '#e2a0e9'
-  manual_tags:
-  - aenami
-  - clouds
-  - pink
-  - dreamy
-  - sky
+  date_added: '2026-01-22'
+  filename: alena-aenami-clouds.jpg
+  manual_tags: []
   path: assets/nature/alena-aenami-clouds.jpg
   resolution: 7680x4320
