@@ -96,6 +96,9 @@ def index(verbose: bool = False):
 def search(
     tags: List[str] = typer.Option([], "--tag", help="Filter by tag (auto or manual). Repeatable: --tag minecraft --tag cozy"),
     color: Optional[str] = typer.Option(None, help="Filter by color (approx hex or simple name logic todo)"),
+    size: Optional[str] = typer.Option(None, help="Filter by size (e.g., 1920x1080)"),
+    date: Optional[str] = typer.Option(None, help="Filter by date added (YYYY-MM-DD)"),
+    filename : Optional[str] = typer.Option(None, help="Filter by filename (partial match)"),
     random_pick: bool = typer.Option(False, "--random", help="Pick a random result"),
     limit: int = typer.Option(10, help="Max results to show"),
     preview: bool = typer.Option(False, "--preview", help="Show image previews (terminal support required)"),
@@ -139,7 +142,15 @@ def search(
                     break
             if not found_color:
                 match = False
-        
+        if size and match:
+            if data.get("resolution") != size:
+                match = False
+        if date and match:
+            if data.get("date_added", "") != date:
+                match = False
+        if name and match:
+            if name.lower() not in Path(data.get("path", "")).name.lower():
+                match = False
         if match:
             results.append((md5, data))
 
